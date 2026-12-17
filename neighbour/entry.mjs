@@ -4,7 +4,7 @@ let moving = false
 const go = () => {
   if (moving) return
   moving = true
-  window.location.replace('https://neighbour-yuenhk-live.onrender.com/')
+  window.location.replace('https://neighbour.wcy.hk/')
 }
 requestAnimationFrame(() => requestAnimationFrame(go))
 // Background tabs can pause animation frames. Keep automatic navigation bounded.
